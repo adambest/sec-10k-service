@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+
+reports/
+cache/
+
+.idea/
+.vscode/
+
+test.pdf
+test_files/

@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+
+  sec-api:
+    build: .
+    container_name: sec_10k_service
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      - ./reports:/app/reports
+      - ./cache:/app/cache
