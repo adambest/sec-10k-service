@@ -1,0 +1,4 @@
+Write a Python API that takes a list of company names and fetches the latest 10-K reports using the SEC APIs documented at the below two URLS: 
+https://www.sec.gov/search-filings/edgar-application-programming-interfaces 
+https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data 
+Once retrieved, the reports should be saved locally to a given folder in PDF format.
